@@ -613,6 +613,1466 @@
         ],
         "lastVerified": "2026-10-04"
       }
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry Funded",
+      "programs": [
+        {
+          "id": "blueberry_1step_eval",
+          "name": "1-Step Challenge (evaluation)",
+          "sizes": [
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 4,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the 1-Step page does not state a reset)",
+          "verified": true,
+          "notes": "Single-phase evaluation. Quotes: 'Achieve a 10% profit target'; 'Max Total Drawdown | 6%' (static, Challenge + Funded); 'a 4% daily loss limit, 3 minimum active trading days'. Daily limit recorded as 4% of initial measured from the higher of day-start balance/equity (rule value '4% (higher of EOD equity or balance)'; contracts-vn.csv records the same rule as '4% x size'). Active day = at least 0.5% closed profit.",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/14070623-1-step-challenge-complete-guide",
+            "https://help.blueberryfunded.com/en/articles/16390779-what-s-changing-on-17-august-2026"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_1step_funded",
+          "name": "1-Step Challenge (funded / Earnings account)",
+          "sizes": [
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 4,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the 1-Step page does not state a reset)",
+          "verified": true,
+          "notes": "Earnings (funded) account carries the same limits as the challenge: 6% static max total drawdown and a 4% daily limit from the higher of day-start balance/equity. No profit target on the Earnings account ('profit target | 10% (Phase 1); none on Earnings account'). Funded reset costs 2x the challenge price (contracts-vn.csv note).",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/14070623-1-step-challenge-complete-guide",
+            "https://help.blueberryfunded.com/en/articles/16390779-what-s-changing-on-17-august-2026"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_2step_eval",
+          "name": "2-Step Challenge (legacy, evaluation phases 1-2)",
+          "sizes": [
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 5,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 10,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the legacy 2-Step page does not state a reset)",
+          "verified": true,
+          "notes": "Legacy program, retired 17 Aug 2026 ('no longer purchasable from 17 Aug 2026; existing accounts keep rules'). Two evaluation phases with targets 10% / 5% (contracts-vn.csv rows T=5,000 then 2,500 on the 50K). 'Max Total Drawdown | 10%' static across phases 1/2/funded; 'Max Daily Drawdown | 5%' measured from the higher of EOD equity or balance. Only the $50K size is documented in the sources (no published size list).",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/12076385-legacy-2-step-challenge-complete-guide"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_2step_funded",
+          "name": "2-Step Challenge (legacy, funded)",
+          "sizes": [
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 5,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 10,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the legacy 2-Step page does not state a reset)",
+          "verified": true,
+          "notes": "Funded stage of the retired 2-Step: same 10% static max total drawdown and 5% daily limit from the higher of EOD equity or balance. 80% split, 14-day reward cycle, minimum $100 realised profit (contracts-vn.csv note). Only the $50K size is documented.",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/12076385-legacy-2-step-challenge-complete-guide"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_flex_1step_eval",
+          "name": "Flex 1-Step (evaluation)",
+          "sizes": [
+            5000,
+            100000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": {
+            "pct": 3,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 12,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the Flex page does not state a reset)",
+          "verified": true,
+          "notes": "Single-phase. Quote: 'Reach a 12% profit target inside a 12% maximum loss and a 3% daily loss limit'; 'Maximum overall loss | 12%, static, floating losses count'. Daily limit: 'Daily loss limit | 3%, from the higher of your opening balance or equity' (contracts-vn.csv records 12%/12%/3% x size). Sizes are published only as a range 'Account sizes | $5K to $100K' (sizesVerified false); the source rows sit at the range endpoints.",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/16390472-what-are-the-rules-on-a-flex-1-step-account"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_flex_1step_funded",
+          "name": "Flex 1-Step (funded)",
+          "sizes": [
+            5000,
+            100000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": {
+            "pct": 3,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 12,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the Flex page does not state a reset)",
+          "verified": true,
+          "notes": "Funded stage of Flex 1-Step: same 12% static maximum overall loss (floating losses count) and 3% daily limit from the higher of opening balance/equity. 85% split, 14-day payout cycle, minimum payout 1% of balance, weekend holding not permitted (contracts-vn.csv note). Sizes published only as the range $5K-$100K (sizesVerified false).",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/16390472-what-are-the-rules-on-a-flex-1-step-account"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_prime_eval",
+          "name": "Prime (evaluation phases 1-2)",
+          "sizes": [
+            2500,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": {
+            "pct": 4,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 10,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the Prime page does not state a reset)",
+          "verified": true,
+          "notes": "Two-phase evaluation with targets 'Phase 1 8% / Phase 2 6%' (contracts-vn.csv carries one row per phase). Quote: 'Both are calculated from your initial account balance, and both are fixed dollar amounts that don't change as your balance moves' - 10% static max total drawdown; 'On a $100,000 account, the Daily Drawdown is $4,000, every day' (4% of initial, from the higher of balance/equity). The published size list is $2,500/$5,000/$10,000/$25,000/$50,000/$100,000; the 200K rows exist in contracts-vn.csv but 200K is not in the published list (sizesVerified false for the whole list).",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/12136509-what-is-the-prime-challenge",
+            "https://help.blueberryfunded.com/en/articles/12136586-what-are-the-drawdown-limits-on-a-prime-account"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_prime_funded",
+          "name": "Prime (funded)",
+          "sizes": [
+            2500,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": {
+            "pct": 4,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 10,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the Prime page does not state a reset)",
+          "verified": true,
+          "notes": "Funded stage of Prime: same fixed 10% static max total drawdown ('fixed dollar amounts from your initial account balance') and 4% daily limit from the higher of balance/equity. 80% split, 14-day reward cycle, 3 active days (contracts-vn.csv note). Size-list caveat as on the evaluation program (200K rows not in the published size list).",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/12136509-what-is-the-prime-challenge",
+            "https://help.blueberryfunded.com/en/articles/12136586-what-are-the-drawdown-limits-on-a-prime-account"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_instant_elite_funded",
+          "name": "Instant Elite (instant funded)",
+          "sizes": [
+            2500,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on Instant Elite: 'There is no daily drawdown, so your equity can move freely within a trading day'.",
+          "maxDrawdown": {
+            "pct": 10,
+            "mode": "trailing_intraday",
+            "lockAt": 0
+          },
+          "reset": "5:00 pm EST (New York) (firm-level fact from the Instant Lite / Synthetic pages; the Instant Elite pages do not state a reset)",
+          "verified": true,
+          "notes": "Instant funded simulated account, no evaluation phase. Quote: 'Your maximum drawdown is 10%, and it trails your equity highs upward' - the rules value reads '10% TRAILING LOCK (trails equity highs, locks at starting balance)', so lockAt 0. 5 minimum active days per reward cycle (active day = at least 0.5% closed profit).",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/11874076-instant-elite-complete-guide",
+            "https://help.blueberryfunded.com/en/articles/11873884-how-is-drawdown-calculated-on-an-instant-elite-account",
+            "https://help.blueberryfunded.com/en/articles/11879872-what-account-sizes-are-available-for-instant-access-sim-accounts"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "blueberry_instant_lite_funded",
+          "name": "Instant Lite (instant funded)",
+          "sizes": [
+            1250,
+            100000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": {
+            "pct": 2,
+            "amountBase": "reference",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 4,
+            "mode": "trailing_intraday",
+            "lockAt": null
+          },
+          "reset": "5:00 pm EST (New York)",
+          "verified": true,
+          "notes": "Instant funded, no evaluation. Quote: 'Maximum drawdown, 4%. This trails the highest equity your account reaches and only ever moves up' - the sources name it a 'trailing lock' but never state a lock level, so lockAt is null (refused to guess; contracts-vn.csv encodes delta=0, which elsewhere in that file means a freeze at the starting balance). Daily limit: 'It is set at 2% of your daily starting equity or balance, whichever is greater', reset 5:00 PM EST. 15% consistency rule delays (never denies) payout; 14-day cycle, no minimum trading days. Sizes published only as a range '$1.25K to $100K' (sizesVerified false); source rows sit at the endpoints.",
+          "sources": [
+            "https://help.blueberryfunded.com/en/articles/16385107-new-what-are-the-rules-on-an-instant-lite-account",
+            "https://help.blueberryfunded.com/en/articles/16386685-how-is-drawdown-calculated-on-instant-lite"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes are from the help.blueberryfunded.com pages cited in sources. Policy fields intentionally not transcribed here (see rules-vn.csv). Daily reset: only the Instant Lite and Synthetic pages state one (5:00 PM EST), so 5:00 PM EST is used firm-wide where a product page is silent."
+    },
+    {
+      "id": "elite_trader_funding",
+      "name": "Elite Trader Funding",
+      "programs": [
+        {
+          "id": "etf_1step_eval",
+          "name": "1 Step (evaluation)",
+          "sizes": [
+            50000,
+            100000,
+            150000,
+            250000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on the 1 Step plan ('DLL theo plan | 1 Step: None | DTF: None | Static: None | Diamond Hands: Yes | EOD: Yes | Fast Track: None').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 5000,
+              "250000": 6500
+            },
+            "mode": "trailing_intraday",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "1 Step plan: 'Trails Intraday Unrealized Profit' - 'the drawdown trails your highest unrealized profit until you've earned realized profits equal to the max drawdown + $100', after which 'your starting balance + $100 becomes your minimum allowable balance' (lockAt 100). Profit target 6% of size ($3,000/$6,000/$9,000 published for 50K/100K/150K; the 250K target is derived). The drawdown amounts are DERIVED in contracts-vn.csv: 'D=safety_net-size-100 (suy ra)' from the published Safety Net table - 'DERIVED - gia tri khong publish truc tiep', so verified=false. Min trade days to pass eval: 5. Size list: '1 Step 50K/100K/150K(/250K)' with 250K marked optional (sizesVerified false).",
+          "sources": [
+            "https://elitetraderfunding.app/help/how-the-1-step-plan-works",
+            "https://elitetraderfunding.app/help/safety-net-requirements",
+            "https://elitetraderfunding.com/api/checkout-products"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "etf_1step_funded",
+          "name": "1 Step (Elite Sim-Funded)",
+          "sizes": [
+            50000,
+            100000,
+            150000,
+            250000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on the 1 Step plan ('1 Step: None').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 5000,
+              "250000": 6500
+            },
+            "mode": "trailing_intraday",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Elite Sim-Funded stage of the 1 Step plan: same intraday trailing drawdown with the freeze at starting balance + $100. Drawdown amounts DERIVED in contracts-vn.csv ('D=safety_net-size-100' from the Safety Net table) - verified=false. 100% of sim profits to the trader (cap $25,000), payout cap per cycle rises per cycle, minimum 8 Active Trading Days before the first payout (8 ATD cycle 1, 10 ATD cycles 2+).",
+          "sources": [
+            "https://elitetraderfunding.app/help/how-the-1-step-plan-works",
+            "https://elitetraderfunding.app/help/safety-net-requirements",
+            "https://elitetraderfunding.com/api/checkout-products"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "etf_eod_eval",
+          "name": "End of Day (evaluation)",
+          "sizes": [
+            50000,
+            100000,
+            150000,
+            250000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": null,
+          "dailyLossNote": "The checkout JSON publishes a daily loss limit of $1,100 (50K) and $2,200 (100K) for the EOD plan - 2.2% of size, hard breach on touch ('EOD: hard breach (fail ngay khi cham intraday)'), converted to a soft breach by the TradeShield add-on. The 150K/250K values were not captured in the source ('cac plan khac null (khong co DLL)' is ambiguous between other sizes and other plans), so no amounts are recorded here rather than extrapolated.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 5000,
+              "250000": 6500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "EOD plan: 'In your Evaluation & Elite account, the drawdown trails your highest end-of-day balance' and freezes at starting balance + $100 ('From then on, your starting balance + $100 becomes your minimum allowable balance'). Drawdown amounts DERIVED in contracts-vn.csv ('D=safety_net-size-100' from the Safety Net table) - verified=false. Profit target 6% ($3,000/$6,000 published for 50K/100K EOD; 150K/250K derived in contracts-vn.csv). Min trade days 5. Sunday evening and Monday count as one trading day. Size list 'EOD 50K/100K/150K(/250K)' with 250K optional (sizesVerified false).",
+          "sources": [
+            "https://elitetraderfunding.app/help/how-the-end-of-day-plan-works",
+            "https://elitetraderfunding.com/api/checkout-products",
+            "https://elitetraderfunding.app/help/safety-net-requirements",
+            "https://elitetraderfunding.app/help/add-on-tradeshield"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "etf_eod_funded",
+          "name": "End of Day (Elite Sim-Funded)",
+          "sizes": [
+            50000,
+            100000,
+            150000,
+            250000
+          ],
+          "sizesVerified": false,
+          "dailyLoss": null,
+          "dailyLossNote": "EOD plan has a daily loss limit, published as $1,100 (50K) / $2,200 (100K) with a hard breach on touch (TradeShield add-on softens it). Values for 150K/250K were not captured in the source JSON - not extrapolated here.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 5000,
+              "250000": 6500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Elite Sim-Funded stage of the EOD plan: same end-of-day trailing drawdown with the freeze at starting balance + $100. Drawdown amounts DERIVED in contracts-vn.csv ('D=safety_net-size-100') - verified=false. 100% sim split (cap $25,000), payout cap rises per cycle, min 8 ATD to first payout.",
+          "sources": [
+            "https://elitetraderfunding.app/help/how-the-end-of-day-plan-works",
+            "https://elitetraderfunding.com/api/checkout-products",
+            "https://elitetraderfunding.app/help/safety-net-requirements",
+            "https://elitetraderfunding.app/help/add-on-tradeshield"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "etf_static_eval",
+          "name": "Static (evaluation)",
+          "sizes": [
+            10000,
+            25000,
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on the Static plan ('Static: None').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "10000": 400,
+              "25000": 900,
+              "50000": 2000
+            },
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Static plan: 'The minimum allowed balance is static -it does not trail or move with unrealized profit' (breach is checked intraday per contracts-vn.csv: floor_clock=close, breach_clock=intraday, delta=-D). Drawdown amounts DERIVED in contracts-vn.csv from the published 'Elite minimum balances' table ('D=size-min_bal', e.g. 50K floor $48,000) - verified=false. Profit target $1,000/$2,000/$4,000 published. Min trade days 5. The safety net only qualifies for rewards and does not change the static level.",
+          "sources": [
+            "https://elitetraderfunding.app/help/how-the-static-account-plan-works",
+            "https://elitetraderfunding.app/help/elite-minimum-balances",
+            "https://elitetraderfunding.com/api/checkout-products"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "etf_static_funded",
+          "name": "Static (Elite Sim-Funded)",
+          "sizes": [
+            10000,
+            25000,
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on the Static plan ('Static: None').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "10000": 400,
+              "25000": 900,
+              "50000": 2000
+            },
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Elite Sim-Funded stage of the Static plan: same static floor, never trails ('The minimum allowed balance is static'). Drawdown amounts DERIVED in contracts-vn.csv from 'Elite minimum balances' - verified=false. 100% sim split (cap $25,000), min 8 ATD to first payout.",
+          "sources": [
+            "https://elitetraderfunding.app/help/how-the-static-account-plan-works",
+            "https://elitetraderfunding.app/help/elite-minimum-balances",
+            "https://elitetraderfunding.com/api/checkout-products"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from elitetraderfunding.app/help and the checkout-products JSON. The CSVs mark the drawdown amounts and some targets as DERIVED ('suy ra' from the published Safety Net / minimum-balance tables), so every ETF program is verified=false. Policy fields intentionally not transcribed (see rules-vn.csv)."
+    },
+    {
+      "id": "earn2trade",
+      "name": "Earn2Trade",
+      "programs": [
+        {
+          "id": "e2t_gauntlet_eval",
+          "name": "Gauntlet Mini (evaluation)",
+          "sizes": [
+            50000,
+            100000,
+            150000,
+            200000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Daily Loss Limit is published as an absolute amount per size: GAU50 $1,100 (2.2% of size) and TCP25 $550 (2.2%). The product-table values for the other sizes are images that did not render in the source capture ('DLL theo size ... cac size khac hien thi trong bang tren trang san pham (anh/khong render)'), so no amounts are recorded here rather than extrapolating 2.2%. Breach is a hard fail: 'if your PnL ever hits the -$550 limit (even if you don't close your position), your evaluation fails'.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3500,
+              "150000": 4750,
+              "200000": 6000
+            },
+            "mode": "trailing_eod",
+            "lockAt": 0
+          },
+          "reset": "5:00 pm CT (daily-loss window 5:00 pm to 5:00 pm CT; Rithmic processes the minimum balance 4-5 pm CT market close)",
+          "verified": false,
+          "notes": "Single-step evaluation -> LiveSim funded. EOD drawdown: 'if you increase your profit by $1.00, then your minimum account balance will also rise by $1.00', measured on the end-of-day balance while open losses count intraday; it freezes at the starting balance: 'This continues until your Maximum Drawdown reaches the starting balance of your account, or in this case, $100,000, at which point it will no longer rise' (lockAt 0). Targets/drawdowns: 50K $3,000/$2,000, 100K $6,000/$3,500, 200K $11,000/$6,000 published ('Growth plan targets & DD'); the 150K tier is NOT published - contracts-vn.csv: 'T/D noi suy tuyen tinh giua tier 100K va 200K ($8,500/$4,750) (suy ra); INTERPOLATED - KHONG co bac 150K cong bo, can verify truoc khi tin' (verified=false). Consistency 30% -> needs at least 4 profitable days. Sizes GAU50/100/150/200 are published.",
+          "sources": [
+            "https://www.earn2trade.com/gauntlet-mini",
+            "https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work",
+            "https://help.earn2trade.com/en/articles/3395926-how-is-my-daily-loss-calculated"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "e2t_gauntlet_funded",
+          "name": "Gauntlet Mini (LiveSim funded)",
+          "sizes": [
+            50000,
+            100000,
+            150000,
+            200000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Published only as absolute amounts for some sizes (GAU50 $1,100 = 2.2%); other sizes' product-table images did not render in the source capture - not extrapolated. Hard fail on breach (per the eval rule).",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3500,
+              "150000": 4750,
+              "200000": 6000
+            },
+            "mode": "trailing_eod",
+            "lockAt": 0
+          },
+          "reset": "5:00 pm CT (daily-loss window 5:00 pm to 5:00 pm CT; Rithmic processes the minimum balance 4-5 pm CT market close)",
+          "verified": false,
+          "notes": "LiveSim funded stage of Gauntlet Mini: same EOD trailing drawdown frozen at the starting balance (lockAt 0). No consistency rule and no buffer on funded (contracts-vn.csv note). Payout split 50% under the first-withdrawal threshold ($2,250/$3,000/$4,000/$5,000 per size tier in contracts-vn.csv) and 80% at/above. Withdrawal cap $5,000/request for GM sizes. The 150K drawdown/target tier is interpolated, not published (see the evaluation program) - verified=false.",
+          "sources": [
+            "https://www.earn2trade.com/gauntlet-mini",
+            "https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work",
+            "https://help.earn2trade.com/en/articles/3395926-how-is-my-daily-loss-calculated"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "e2t_tcp_eval",
+          "name": "Trader Career Path (evaluation)",
+          "sizes": [
+            25000,
+            50000,
+            100000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Daily Loss Limit is published as an absolute amount per size: TCP25 $550 (2.2% of size). The product-table values for TCP50/TCP100 are images that did not render in the source capture ('DLL theo size') - not extrapolated. Hard fail on breach: 'if your PnL ever hits the -$550 limit (even if you don't close your position), your evaluation fails'.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1500,
+              "50000": 2000,
+              "100000": 3500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 0
+          },
+          "reset": "5:00 pm CT (daily-loss window 5:00 pm to 5:00 pm CT; Rithmic processes the minimum balance 4-5 pm CT market close)",
+          "verified": true,
+          "notes": "Single-step evaluation -> LiveSim funded. TCP25 table: 'Virtual Starting Balance $25,000 Profit Goal $1,750 EOD Drawdown $1,500 Daily Loss Limit $550'; 50K/100K tiers from 'Growth plan targets & DD' ($3,000/$2,000 and $6,000/$3,500). EOD drawdown trails the end-of-day balance ('+$1.00 profit -> minimum balance +$1.00') and freezes at the starting balance ('at which point it will no longer rise', lockAt 0). Consistency 30% -> at least 4 profitable days; no minimum trading days. Sizes TCP25/50/100 published.",
+          "sources": [
+            "https://www.earn2trade.com/trader-career-path",
+            "https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work",
+            "https://help.earn2trade.com/en/articles/3395926-how-is-my-daily-loss-calculated"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "e2t_tcp_funded",
+          "name": "Trader Career Path (LiveSim funded)",
+          "sizes": [
+            25000,
+            50000,
+            100000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Published only as absolute amounts for some sizes (TCP25 $550 = 2.2%); TCP50/TCP100 product-table images did not render in the source capture - not extrapolated.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1500,
+              "50000": 2000,
+              "100000": 3500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 0
+          },
+          "reset": "5:00 pm CT (daily-loss window 5:00 pm to 5:00 pm CT; Rithmic processes the minimum balance 4-5 pm CT market close)",
+          "verified": true,
+          "notes": "LiveSim funded stage of the Trader Career Path: same EOD trailing drawdown frozen at the starting balance (lockAt 0); consistency is not applied on funded and there is no buffer (contracts-vn.csv note). Split 50% under the first-withdrawal thresholds ($1,500/$2,250/$3,000 per size) and 80% at/above. Withdrawal caps TCP25 $1,750 / TCP50 $3,000 / TCP100 $6,000 per request; payouts processed weekly on Wednesdays.",
+          "sources": [
+            "https://www.earn2trade.com/trader-career-path",
+            "https://help.earn2trade.com/en/articles/5372687-how-does-end-of-day-drawdown-work",
+            "https://help.earn2trade.com/en/articles/3395926-how-is-my-daily-loss-calculated"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from earn2trade.com and help.earn2trade.com. The Gauntlet Mini programs are verified=false because their 150K tier is explicitly INTERPOLATED in contracts-vn.csv ('KHONG co bac 150K cong bo'); the TCP tiers are published. Policy fields intentionally not transcribed (see rules-vn.csv)."
+    },
+    {
+      "id": "legends_trading",
+      "name": "Legends Trading",
+      "programs": [
+        {
+          "id": "legends_apprentice_eval",
+          "name": "Apprentice Evaluation",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit: 'No Daily Loss Limit (DLL) in eval or funded'.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1000,
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "One evaluation phase -> Master funded. 'EOD Trailing Max Loss: 50K $2,000 - 100K $3,000 - 150K $4,500' published; the 25K row is DERIVED in contracts-vn.csv ('T/D for 25K DERIVED (not in published table): T=6%xsize, D=4%xsize') - verified=false. Mechanics: 'Master Accounts moved from intraday trailing -> End-of-Day (EOD) tracking'. Freeze: 'Live Trailing Drawdown stop at starting balance plus $100' (rule text names Master accounts; the eval rows carry the same delta=+100). Minimum 1 trading day. CONTRADICTION in sources: eval max contracts 2 minis/20 micros (KB) vs 10 contracts/50 micros (plans page) for 25K.",
+          "sources": [
+            "https://knowledge.thelegendstrading.com/en/articles/12099518-apprentice-evaluation-guidelines",
+            "https://knowledge.thelegendstrading.com/en/articles/13512545-apprentice-plan-update-eod-tracking-one-day-pass-no-scaling-effective-now"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "legends_apprentice_funded",
+          "name": "Apprentice -> Master (funded)",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit: 'No Daily Loss Limit (DLL) in eval or funded'.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1000,
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Master funded account (from the Apprentice evaluation): contracts-vn.csv records 'funded D = same EOD trailing max loss as eval', so the 25K amount ($1,000) is the same derived value as on the evaluation program - verified=false. Freeze: 'Live Trailing Drawdown stop at starting balance plus $100' -> lockAt 100. No DLL. Payout: 7 winning days of $200+, 90/10 split, first-payout profit target $3,000/$5,000/$7,500 (the 25K first-payout target is not published). Consistency 35% (the FAQ says 'of profit target' - contradiction flagged in contracts-vn.csv).",
+          "sources": [
+            "https://knowledge.thelegendstrading.com/en/articles/12099648-master-account-rules-guidelines",
+            "https://knowledge.thelegendstrading.com/en/articles/13512545-apprentice-plan-update-eod-tracking-one-day-pass-no-scaling-effective-now"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "legends_elite_eval",
+          "name": "Elite Evaluation",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on the Elite evaluation ('Daily Loss Limit | None').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1250,
+              "50000": 2200,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "Elite evaluation: one-time fee, no activation/reset/recurring. Published table: profit target $1,500/$2,700/$6,000/$9,000 and 'Trailing Drawdown' $1,250/$2,200/$3,000/$4,500 (contracts-vn.csv records floor_clock=close, i.e. end-of-day tracking; the pages do not state whether open P/L is included intraday). The rows carry delta=+100, matching the published freeze 'Live Trailing Drawdown stop at starting balance plus $100' (the freeze rule names Master accounts). No DLL in eval; 40% consistency (delay); 5 winning days of $100+ (25K tier).",
+          "sources": [
+            "https://knowledge.thelegendstrading.com/en/articles/12720898-simplified-evaluation-structure"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "legends_elite_funded",
+          "name": "Elite -> Elite Master (funded)",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "amountBySize": {
+              "25000": 700,
+              "50000": 1200,
+              "100000": 2000,
+              "150000": 3000
+            },
+            "reference": "balance",
+            "kind": "soft"
+          },
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1250,
+              "50000": 2200,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "Elite Master funded: same trailing drawdown as the Elite evaluation ($1,250/$2,200/$3,000/$4,500) with the freeze at starting balance + $100 (delta=+100). DLL $700/$1,200/$2,000/$3,000 published ('Elite Master | Co DLL'); the breach is soft: 'Hitting DLL will result in liquidation, however your account will be unlocked the following session' (kind 'soft'). The sources do not state whether the DLL is measured from day-start balance or the higher of balance/equity - recorded as day-start balance, refused to guess further; no DLL reset time is published either. 40% consistency; 5 winning days per payout ($100/$150/$200/$250 by size); fixed payout cap. CONTRADICTION in sources: 100K buffer $3,000 (buffer table) vs $2,500 (payout examples).",
+          "sources": [
+            "https://knowledge.thelegendstrading.com/en/articles/12720935-transition-to-master-account",
+            "https://knowledge.thelegendstrading.com/en/articles/12725163-key-notes-about-scaling"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "legends_straight_to_master_funded",
+          "name": "Straight to Master (legacy, instant funded)",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Not published for Straight to Master: the source rows carry no DLL, and the 'no DLL' rule text covers Apprentice eval/funded and Elite eval, not this legacy account (refused to infer).",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 1000,
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Legacy instant-funding account (straight to Master, no evaluation phase), 'an a legacy account type that is not currently available for purchase' with no resets. contracts-vn.csv records an EOD trailing max loss of $1,000/$2,000/$3,000/$4,500 with delta=+100 (freeze at starting balance + $100), but rules-vn.csv has no dedicated drawdown rule row for this account - only sizes, one-time pricing and the 'Legacy Master 90/10' payout row (min balance to request $27,000/$53,000/$104,000/$156,250, cap $1,500/$2,000/$2,500/$2,750, 10 trading days between requests, 90/10 split) - so verified=false.",
+          "sources": [
+            "https://knowledge.thelegendstrading.com/en/articles/12462799-legacy-straight-to-master-account-objectives-and-rules",
+            "https://knowledge.thelegendstrading.com/en/articles/13510363-legacy-master-account-payout-process-payout-policy"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from knowledge.thelegendstrading.com and thelegendstrading.com/plans. The source CSV flags a CONTRADICTION between the buffer table and the payout examples for the 100K Elite Master, and a contracts contradiction on Apprentice 25K max contracts - both refused to resolve and left in the program notes. Policy fields intentionally not transcribed (see rules-vn.csv)."
+    },
+    {
+      "id": "lux_trading_firm",
+      "name": "Lux Trading Firm",
+      "programs": [
+        {
+          "id": "lux_1step_eval",
+          "name": "1-Step Evaluation (evaluation)",
+          "sizes": [
+            100000,
+            400000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit concept at Lux: 'Khong co khai niem daily loss limit rieng' (the rules-vn.csv daily-loss row is status NOT_PUBLISHED); risk is controlled by the single-trade profit cap instead.",
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "1-Step Evaluation under the current ruleset. Quote: 'All accounts use a 6% static drawdown, meaning your drawdown is fixed at 6% of the starting balance and does not move up as your account grows' (absolute floors: $94,000 / $376,000 / $940,000 = start - 6%). Targets by size: 10% / $10,000 (100k), 12% / $48,000 (400k), 15% / $150,000 (1M). 'We do not have any minimum or maximum number of trading days.' Fees are charged in GBP (199/449/999) and refunded 100% after Stage One. Single-trade profit limit 5% of target; no best-day consistency rule.",
+          "sources": [
+            "https://luxtradingfirm.com/rules-of-engagement-3/"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "lux_1step_funded",
+          "name": "1-Step Evaluation (funded stages)",
+          "sizes": [
+            100000,
+            400000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit concept at Lux (rules-vn.csv daily-loss row is NOT_PUBLISHED: 'Khong co khai niem daily loss limit rieng').",
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "Funded stages after the 1-Step Evaluation: same 6% static drawdown fixed from the starting balance. 80% split, no fixed withdrawal cycle; minimum payout / cap NOT published. Stage scaling: 100k -> 7 stages, 400k -> 5, 1M -> 4, +10% per stage up to $10,000,000 (contracts-vn.csv note).",
+          "sources": [
+            "https://luxtradingfirm.com/rules-of-engagement-3/"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "lux_insta_eval",
+          "name": "INSTA (1-phase target)",
+          "sizes": [
+            100000,
+            400000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit concept at Lux (rules-vn.csv daily-loss row is NOT_PUBLISHED).",
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "INSTA is instant funding (no separate evaluation purchase); the source models its single target phase as an eval row. Quote: 'Profit target is 12% / $12,000' (12% of size on 100k and 400k). Same 6% static drawdown fixed from the starting balance. Fee GBP 299/699, no refund, no scaling (contracts-vn.csv note).",
+          "sources": [
+            "https://luxtradingfirm.com/rules-of-engagement-3/"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "lux_insta_funded",
+          "name": "INSTA (funded)",
+          "sizes": [
+            100000,
+            400000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit concept at Lux (rules-vn.csv daily-loss row is NOT_PUBLISHED).",
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "INSTA funded row of the same instant-funded account: withdraw when the target is met with no violation and no open orders, and receive 80% of the profit target (contracts-vn.csv: 'Payout: rut khi dat target, khong vi pham, khong lenh mo -> nhan 80% cua profit target'). Minimum payout / cap not published. Same 6% static drawdown fixed from the starting balance.",
+          "sources": [
+            "https://luxtradingfirm.com/rules-of-engagement-3/"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "lux_prediction_eval",
+          "name": "Prediction Markets (evaluation)",
+          "sizes": [
+            10000,
+            20000,
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit concept at Lux (rules-vn.csv daily-loss row is NOT_PUBLISHED).",
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Only fees are published for Prediction Markets ('10k for only GBP 85' - 10k GBP 85 / 20k GBP 170 / 50k GBP 350, 7-day free trial); target, drawdown and split are NOT published ('Chi cong bo fee 85/170/350 GBP + 7-day free trial; khong cong bo target/DD/split cho product nay'). The values recorded here are the DERIVED gate values from contracts-vn.csv: 'D=6% x size (Lux static 6% moi account); T=10% x size (Lux baseline stage target 10%); delta=-D ...; DERIVED - gia tri khong publish truc tiep' - verified=false.",
+          "sources": [
+            "https://luxtradingfirm.com/",
+            "https://luxtradingfirm.com/rules-of-engagement-3/"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "lux_prediction_funded",
+          "name": "Prediction Markets (funded)",
+          "sizes": [
+            10000,
+            20000,
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit concept at Lux (rules-vn.csv daily-loss row is NOT_PUBLISHED).",
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": false,
+          "notes": "Payout terms for Prediction Markets are NOT published ('Khong cong bo dieu khoan payout cho Prediction Markets'). The 6% static drawdown recorded here is the DERIVED gate value from contracts-vn.csv ('D=6% x size (Lux static 6% moi account); delta=-D; ... DERIVED - gia tri khong publish truc tiep') - verified=false.",
+          "sources": [
+            "https://luxtradingfirm.com/",
+            "https://luxtradingfirm.com/rules-of-engagement-3/"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from luxtradingfirm.com. Lux publishes no daily loss limit ('Khong co khai niem daily loss limit rieng', NOT_PUBLISHED). Prediction Markets values are explicitly DERIVED gate values in the source CSV (target/DD/split not published) and are kept marked verified=false rather than dropped or guessed. Policy fields intentionally not transcribed (see rules-vn.csv)."
+    },
+    {
+      "id": "phidias",
+      "name": "Phidias Propfirm",
+      "programs": [
+        {
+          "id": "phidias_10k_challenge_funded",
+          "name": "10K Challenge (monthly contest)",
+          "sizes": [
+            10000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan: 'Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)' (VERIFIED).",
+          "maxDrawdown": {
+            "amountBySize": {
+              "10000": 10000
+            },
+            "mode": "trailing_eod",
+            "lockAt": null
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "Monthly contest account: 'account $10,000 USD' for $30 with code 'PHIDIAS'; the highest monthly profit wins the pool. Drawdown published as '10K Challenge drawdown | Trailing $10,000 EOD' - a $10,000 trailing drawdown on a $10,000 account (100% of size), recorded exactly as published. Lock semantics are not stated (contracts-vn.csv encodes delta=0, which elsewhere in that file means a freeze at the starting balance) - lockAt left null, refused to guess. Profit target, split and payout are NOT published ('rules.csv KHONG cong bo target, split hay payout'). Overnight/weekend allowed (25 E-mini / 250 micro).",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "phidias_e2l_eval",
+          "name": "Express to Live (E2L) evaluation",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan ('Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 500,
+              "50000": 650,
+              "100000": 800,
+              "150000": 1000
+            },
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "Express to Live (E2L): static drawdown that never trails ('E2L = static, khong bao gio trail' - 25K $500 / 50K $650 / 100K $800 / 150K $1,000). 'Liquidation = Initial Capital - Static Drawdown' (floors $24,500 / $49,350 / $99,200 / $149,000). No DLL. Profit targets $1,500 / $2,500 / $3,500 / $4,500; 0 min trading days on eval; 80/20 split; no overnight/weekend holding (breach disqualifies the account).",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "phidias_e2l_funded",
+          "name": "Express to Live (E2L) funded",
+          "sizes": [
+            25000,
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan ('Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "25000": 500,
+              "50000": 650,
+              "100000": 800,
+              "150000": 1000
+            },
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "E2L funded: same static floors (liquidation = initial - static drawdown). No DLL. There are no profit payouts on E2L - instead a bonus of $1,000 / $2,000 / $3,000 / $4,500 split 80/20 plus LIVE credit; LIVE accounts from E2L pay out daily with a $500 minimum (contracts-vn.csv + 'Bonus thay cho payout tren E2L').",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "phidias_fundamental_eval",
+          "name": "Fundamental (evaluation)",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan ('Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2500,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "Fundamental evaluation: 'Fundamental/Premium = EOD trailing | 50K $2,500 - 100K $3,000 - 150K $4,500; tinh lai cuoi ngay, khong doi trong ngay' (re-fixed at session end 10:00 PM UTC+2, constant during the day). Freeze at starting balance + $100 (delta=+100 in the source rows; the rules value words it 'Freeze level (delta) khi funded', the eval rows carry the same delta). Profit targets $4,000 / $6,000 / $9,000 (1.6x the drawdown). No DLL; 3 min trading days on eval; 80/20 split; all positions must close before end of day (holding overnight disqualifies).",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "phidias_fundamental_funded",
+          "name": "Fundamental (CASH funded)",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan ('Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2500,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "Fundamental CASH funded: same EOD trailing drawdown with the published freeze 'Dung trail tai start + $100 -> floor $50,100 / $100,100 / $150,100' (lockAt 100). No DLL. 30% consistency on CASH accounts only, and it never hard-fails: 'Khong fail - chi can tang tong profit de ngay tot nhat < 30%'. 10 trading days between payouts; min withdrawal $500; per-request cap $2,000 / $2,500 / $2,750; positions must close before end of day.",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "phidias_premium_eval",
+          "name": "Premium (evaluation)",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan ('Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2500,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "Premium evaluation: same 'Fundamental/Premium = EOD trailing' drawdowns ($2,500 / $3,000 / $4,500), re-fixed at session end (10:00 PM UTC+2), freeze at starting balance + $100 (delta=+100 in the source rows). Profit targets $4,000 / $6,000 / $9,000. No DLL; 1 min trading day; split starts 75/25 and rises to 100% from payout 5+; overnight and weekend holding allowed.",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "phidias_premium_funded",
+          "name": "Premium (CASH funded)",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on any Phidias plan ('Daily loss limit | None tren tat ca plan (E2L, Fundamental, Premium, 10K)').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2500,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 100
+          },
+          "reset": "10:00 PM UTC+2 (session end; the EOD drawdown is re-fixed at this time)",
+          "verified": true,
+          "notes": "Premium CASH funded: same EOD trailing drawdown with the freeze at starting balance + $100. No DLL. 30% consistency (delay only); 5 trading days between payouts; min withdrawal $500; per-request cap $2,000 / $2,500 / $2,750; overnight and weekend holding allowed (Premium only).",
+          "sources": [
+            "https://phidiaspropfirm.com/rules"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from phidiaspropfirm.com/rules. Phidias publishes no daily loss limit on any plan (VERIFIED row 'Daily loss limit | None'). The 10K Challenge keeps its published 'Trailing $10,000 EOD' even though that equals 100% of the account size - unusual but exactly as published. Policy fields intentionally not transcribed (see rules-vn.csv)."
+    },
+    {
+      "id": "upcomers",
+      "name": "Upcomers",
+      "programs": [
+        {
+          "id": "upcomers_ash_eval",
+          "name": "Ash Half-Step Challenge (evaluation)",
+          "sizes": [
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000,
+            300000,
+            500000,
+            800000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 3,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "trailing_intraday",
+            "lockAt": 0
+          },
+          "reset": "00:00 UTC (daily drawdown window 00:00-23:59 UTC)",
+          "verified": true,
+          "notes": "Ash (Half-Step) Challenge: 'Profit Target: 2%'. Max Overall Loss = 6% Dynamic Risk Shield: 'It tracks your account's highest equity point (High Water Mark). The drawdown limit is always 6% below this peak', 'Starts at 6% below your initial balance', only moves up and locks at the initial balance (delta=0, floor_clock=intraday). Daily Drawdown 3% (hard): 'At 00:00 UTC, the system looks at two numbers: your equity and your balance. It takes whichever is HIGHER and calculates the daily drawdown limit from that number' - recorded as 3% of initial measured from the higher of 00:00 UTC balance/equity (contracts-vn.csv: 'D/T/DLL la % cua size'); if the firm instead computes 3% of that day-start number the amount floats with it - the sources do not disambiguate, so both readings are left here. No min trading days. Sizes enumerated by the per-size price list captured from the Upcomers pricing page (no separate size-list rule row).",
+          "sources": [
+            "https://help.upcomers.com/en/articles/12982384-ash-half-step-challenge",
+            "https://help.upcomers.com/en/articles/12983894-thunderbolt-challenge-cfd-complete-rules-overview",
+            "https://help.upcomers.com/en/articles/8496661-how-can-i-calculate-the-daily-drawdown"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "upcomers_ash_funded",
+          "name": "Ash (funded)",
+          "sizes": [
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000,
+            300000,
+            500000,
+            800000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 3,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "trailing_intraday",
+            "lockAt": 0
+          },
+          "reset": "00:00 UTC (daily drawdown window 00:00-23:59 UTC)",
+          "verified": true,
+          "notes": "Ash funded: same 6% Dynamic Risk Shield (trails the highest equity, locks at the initial balance) and 3% daily drawdown, 00:00-23:59 UTC, hard. Profit target 2% of size. Best Day Rule 20% applies on funded only and is soft ('SOFT - khong breach account, chi hoan payout'); Max Single Trade Loss 3% on funded is a hard breach. Payout requires at least 1% profit from initial balance; split 90% by default (80%/100% selectable at checkout). No min trading days.",
+          "sources": [
+            "https://help.upcomers.com/en/articles/12982384-ash-half-step-challenge",
+            "https://help.upcomers.com/en/articles/12983894-thunderbolt-challenge-cfd-complete-rules-overview",
+            "https://help.upcomers.com/en/articles/8496661-how-can-i-calculate-the-daily-drawdown"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "upcomers_thunderbolt_eval",
+          "name": "Thunderbolt 1-Phase Challenge (evaluation)",
+          "sizes": [
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000,
+            300000,
+            500000,
+            800000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 3,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "trailing_intraday",
+            "lockAt": 0
+          },
+          "reset": "00:00 UTC (daily drawdown window 00:00-23:59 UTC)",
+          "verified": true,
+          "notes": "Thunderbolt (1-Phase) Challenge: 'Profit Target: 5%'. 6% Dynamic Risk Shield trailing the highest equity and locking at the initial balance (delta=0, floor_clock=intraday); Daily Drawdown 3% hard, reset 00:00 UTC, measured from the higher of equity/balance at that moment (base ambiguity noted on the Ash evaluation program). No min trading days. Sizes enumerated by the per-size price list captured from the Upcomers pricing page.",
+          "sources": [
+            "https://help.upcomers.com/en/articles/12983894-thunderbolt-challenge-cfd-complete-rules-overview",
+            "https://help.upcomers.com/en/articles/8496661-how-can-i-calculate-the-daily-drawdown"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "upcomers_thunderbolt_funded",
+          "name": "Thunderbolt (funded)",
+          "sizes": [
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000,
+            300000,
+            500000,
+            800000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 3,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 6,
+            "mode": "trailing_intraday",
+            "lockAt": 0
+          },
+          "reset": "00:00 UTC (daily drawdown window 00:00-23:59 UTC)",
+          "verified": true,
+          "notes": "Thunderbolt funded: same 6% dynamic drawdown (locks at the initial balance) and 3% daily drawdown (00:00-23:59 UTC, hard). Profit target 5% of size. Best Day Rule 20% (soft/delay, funded only); Max Single Trade Loss 3% (hard breach); payout requires at least 1% profit from initial balance; split 90% default (80%/100% at checkout).",
+          "sources": [
+            "https://help.upcomers.com/en/articles/12983894-thunderbolt-challenge-cfd-complete-rules-overview",
+            "https://help.upcomers.com/en/articles/8496661-how-can-i-calculate-the-daily-drawdown"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "upcomers_vanguard_funded",
+          "name": "Vanguard (instant funded)",
+          "sizes": [
+            2000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            200000,
+            300000,
+            500000,
+            800000,
+            1000000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": {
+            "pct": 4,
+            "amountBase": "initial",
+            "reference": "max",
+            "kind": "hard"
+          },
+          "maxDrawdown": {
+            "pct": 7,
+            "mode": "trailing_intraday",
+            "lockAt": 0
+          },
+          "reset": "00:00 UTC (daily drawdown window 00:00-23:59 UTC)",
+          "verified": true,
+          "notes": "Vanguard = instant funding (funded immediately, no evaluation, no profit target). 'Maximum Overall Loss' 7% Dynamic Risk Shield trailing the highest equity and locking at the initial balance (delta=0, floor_clock=intraday); Daily Drawdown 4% hard, reset 00:00 UTC, from the higher of equity/balance (base ambiguity noted on the Ash evaluation program). Best Day Rule 20% (soft/delay, funded only). Payout eligibility: 6 profitable days each at least 0.5% of initial balance; min payout $100 (trader's share after split); split 90%.",
+          "sources": [
+            "https://help.upcomers.com/en/articles/12959391-vanguard-cfd-instant-funding-program",
+            "https://help.upcomers.com/en/articles/8496661-how-can-i-calculate-the-daily-drawdown"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from help.upcomers.com. Daily-loss base ambiguity refused to resolve: contracts-vn.csv records the limits as '% cua size' while the help page says the 00:00 UTC limit is calculated from the higher of equity/balance - both readings are recorded in the program notes. Policy highlights from the same source (not modelled here): copy trading allowed between your own accounts, 'Pass Your Challenge'/signal services banned; weekend holding allowed on all accounts. Sizes come from the per-size pricing list (no explicit size-list rule row)."
+    },
+    {
+      "id": "uprofit",
+      "name": "UProfit (UProfitTrader)",
+      "programs": [
+        {
+          "id": "uprofit_flex_eval",
+          "name": "FLEX (evaluation)",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on FLEX: 'DAY $1,100/$2,200/$3,000; SOFT $1,100/$2,200/$3,000 (includes commissions); FLEX none'.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 0
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "FLEX evaluation. Quote: 'EOD (Flex/Soft/DAY): 50K $2,000 - 100K $3,000 - 150K $4,500'. The EOD trailing drawdown locks at the starting balance - contracts-vn.csv: 'starts at $48,000 and updates up to $50,000' on the 50K (delta=0), i.e. lockAt 0. Breach is checked intraday (breach_clock=intraday). Profit targets $3,000 / $6,000 / $9,000. Consistency 50% applies in eval and 'only delays, never breaches'. Contract limit 3 E-mini / 30 micro (1 E-mini = 10 micro). Overnight/weekend holding not allowed (system closes positions 4:10 PM ET).",
+          "sources": [
+            "https://help.uprofittrader.com/hc/en-us/articles/52062905513620-UProfit-Flex-Trading-Parameters",
+            "https://help.uprofittrader.com/hc/en-us/articles/52062715698580-UProfit-Flex-Payout-Policy"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "uprofit_flex_funded",
+          "name": "FLEX (Virtual Live funded)",
+          "sizes": [
+            50000,
+            100000,
+            150000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "No daily loss limit on FLEX ('FLEX none').",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 2000,
+              "100000": 3000,
+              "150000": 4500
+            },
+            "mode": "trailing_eod",
+            "lockAt": 0
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "FLEX Virtual Live (funded): same EOD drawdown that trails and then locks at the starting balance (delta=0). No daily loss limit. 90/10 split; consistency 40% (live-virtual) gates payout; at least 3 profit days; payout cap = 3% of size ($1,500 / $3,000 / $4,500); max 6 withdrawals then the account closes. Inactivity: at least 1 completed trade per week (week = Sun 6 PM ET to Fri 4:10 PM ET) or breach.",
+          "sources": [
+            "https://help.uprofittrader.com/hc/en-us/articles/52062905513620-UProfit-Flex-Trading-Parameters",
+            "https://help.uprofittrader.com/hc/en-us/articles/52062715698580-UProfit-Flex-Payout-Policy"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "uprofit_one_eval",
+          "name": "ONE 50K (evaluation)",
+          "sizes": [
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Not published for the ONE 50K account - the daily-loss rule lists DAY, SOFT and FLEX only ('DAY $1,100/$2,200/$3,000; SOFT $1,100/$2,200/$3,000; FLEX none'); refused to infer a limit from the omission.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 1000
+            },
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "ONE 50K (only size). Static drawdown: 'loss limit fixed at $49,000, does not trail' - $1,000 below the $50,000 initial balance (contracts-vn.csv: 'static drawdown fixed at $49000 = delta -D ... never trails'). Breach if equity or balance touches $49,000 at any time (breach_clock=intraday). Profit target $2,500; minimum 2 trading days; consistency 50%; contract limit 2 E-mini / 20 micro (1 E-mini = 10 micro); activation fee $0.",
+          "sources": [
+            "https://help.uprofittrader.com/hc/en-us/articles/49114355917716-What-is-Static-Drawdown-in-the-ONE-50K-Account",
+            "https://help.uprofittrader.com/hc/en-us/articles/49114317399828-How-does-the-ONE-50K-account-work"
+          ],
+          "lastVerified": "2026-10-04"
+        },
+        {
+          "id": "uprofit_one_funded",
+          "name": "ONE 50K (Virtual Live funded)",
+          "sizes": [
+            50000
+          ],
+          "sizesVerified": true,
+          "dailyLoss": null,
+          "dailyLossNote": "Not published for the ONE 50K account (the daily-loss rule covers DAY/SOFT/FLEX only) - not inferred.",
+          "maxDrawdown": {
+            "amountBySize": {
+              "50000": 1000
+            },
+            "mode": "static",
+            "lockAt": null
+          },
+          "reset": "unknown (not published)",
+          "verified": true,
+          "notes": "ONE 50K Virtual Live (funded): same static floor at $49,000 ('static floor fixed at $49000 ... never trails'). Payout rule: no SafetyNet; after 5 profit days of $150+; max 50% of earnings per request; cap $2,000/request; max 6 withdrawals; and 'DD set to $0 after first payout' (published as-is; the sources do not elaborate what that state means mechanically).",
+          "sources": [
+            "https://help.uprofittrader.com/hc/en-us/articles/49114355917716-What-is-Static-Drawdown-in-the-ONE-50K-Account",
+            "https://help.uprofittrader.com/hc/en-us/articles/49177986296468-UProfit-One-Payout-Policy"
+          ],
+          "lastVerified": "2026-10-04"
+        }
+      ],
+      "notes": "Program values transcribed from the parent repo's vn dataset (contracts-vn.csv + rules-vn.csv, snapshot 2026-10-04); quotes from help.uprofittrader.com. Neither FLEX nor ONE publishes a daily loss limit (FLEX explicitly 'none'; ONE simply absent from the daily-loss rule - refused to infer). Policy highlights from the same source (not modelled here): automation/AI/HFT prohibited, VPS/VPN strictly prohibited, copy trading only via the integrated tool between your own accounts. No daily reset time is published for these plans."
     }
   ]
 }

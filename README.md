@@ -25,8 +25,9 @@ bundled dataset): `{"mcpServers": {"prop-firm-rules": {"command": "npx", "args":
 ![prop-firm-rules: sourced prop firm drawdown rules dataset and calculator](.github/social-preview.png)
 
 An open, **sourced** dataset of prop-firm risk rules (daily loss limit, max drawdown, static vs trailing, lock level,
-daily reset time) for **FTMO, FundedNext, The5ers, E8 Markets, FundingPips, Alpha Capital, Blue Guardian, Topstep and
-Apex Trader Funding**, plus a tiny zero-dependency **drawdown calculator** library in JavaScript and Python.
+daily reset time) for **FTMO, FundedNext, The5ers, E8 Markets, FundingPips, Alpha Capital, Blue Guardian, Topstep,
+Apex Trader Funding, Blueberry Funded, Elite Trader Funding, Earn2Trade, Legends Trading, Lux Trading Firm,
+Phidias Propfirm, Upcomers and UProfit**, plus a tiny zero-dependency **drawdown calculator** library in JavaScript and Python.
 
 Every rule links to the firm's own help or rules page and carries a `lastVerified` date. Values that could not be
 confirmed on an official page are flagged `verified: false` or listed in `unverifiedFields`.
@@ -69,7 +70,7 @@ The dataset also includes each firm's published **copy-trading, multi-account an
 
 | Path | What |
 |---|---|
-| [`data/firms.json`](data/firms.json) | The dataset (9 firms, 13 programs). Same content as [`data/firms.yaml`](data/firms.yaml) |
+| [`data/firms.json`](data/firms.json) | The dataset (17 firms, 60 programs). Same content as [`data/firms.yaml`](data/firms.yaml) |
 | [`js/calc.mjs`](js/calc.mjs) | Pure calculator, works in browsers and Node (no DOM, no deps) |
 | [`js/index.mjs`](js/index.mjs) | Node entry: calculator + bundled dataset + `getProgram`, `getFirm`, `check` helpers |
 | [`python/prop_firm_rules/`](python/prop_firm_rules/__init__.py) | Python port with the same semantics (stdlib only) |

@@ -130,8 +130,8 @@ test('conservative measure: floating profit does not hide a balance below the fl
   assert.ok(r.room < 0);
 });
 
-test('rules data: 8-12 firms, every program has https sources, a last-verified date and a verified flag', () => {
-  assert.ok(data.firms.length >= 8 && data.firms.length <= 12, `firm count ${data.firms.length}`);
+test('rules data: 8-20 firms, every program has https sources, a last-verified date and a verified flag', () => {
+  assert.ok(data.firms.length >= 8 && data.firms.length <= 20, `firm count ${data.firms.length}`);
   for (const f of data.firms) for (const p of f.programs) {
     assert.ok(Array.isArray(p.sources) && p.sources.length > 0, `${p.id} sources`);
     for (const s of p.sources) assert.match(s, /^https:\/\//, `${p.id} source ${s}`);
